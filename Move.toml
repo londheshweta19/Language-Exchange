@@ -1,0 +1,15 @@
+[package]
+name = "LanguadeExchange"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x3ea7698d82ac2712d97da02e67f47db9bbc164d487e1c6839bd753510a87c83b"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
